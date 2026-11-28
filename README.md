@@ -38,35 +38,51 @@
 
 <a id="about" title="About Rehan Raza"></a>
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm **Rehan Raza**, a Computer Science & Engineering undergraduate specialising in **Data Science** at **Galgotias University**, graduating in **2027**.
+<div align="center">
 
-I enjoy turning ideas into practical, user-focused products. My interests span **software development, web technologies, data analytics and AI/ML**—with a focus on building applications that are useful, reliable and easy to use.
+### Hi, I'm Rehan Raza.
 
-Currently, I'm working as a **Data Analysis Intern at VisioTechon Services**. I've also gained hands-on experience through a software development internship and virtual internship programmes in AI/ML and AWS data engineering.
+**Software Development · Data Science · Artificial Intelligence**
+
+*I build, experiment and learn by turning ideas into practical technology.*
+
+</div>
+
+I'm a **Computer Science & Engineering undergraduate specialising in Data Science at Galgotias University**, graduating in **2027**. I’m interested in the space where software engineering, data and AI come together—and in creating products that solve real problems with a thoughtful user experience.
+
+My experience so far includes a **Data Analysis Internship at VisioTechon Services**, a **Software Development Internship at Bluestock Fintech**, and virtual internship programmes in **AI/ML and AWS Data Engineering**. Alongside these, I keep strengthening my skills through hands-on projects, problem-solving and exploring new tools.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>WHAT I WORK ON</h3>
-      • Web &amp; backend development<br />
-      • Data analysis and visualisation<br />
-      • AI/ML-powered applications<br />
-      • Building and improving real-world projects
+    <td align="center" width="50%">
+      <h3>🧭 MY DIRECTION</h3>
+      <strong>Software Engineering</strong><br />
+      Web · Backend · Application Development
+      <br /><br />
+      <strong>Data &amp; AI</strong><br />
+      Data Analytics · Machine Learning · AI Applications
     </td>
-    <td width="50%" valign="top">
-      <h3>BEYOND THE CODE</h3>
-      • Google Gemini Ambassador<br />
-      • Smart India Hackathon 2026 — Top 50 selection from 150<br />
-      • Interested in continuous learning and collaboration
+    <td align="center" width="50%">
+      <h3>⚡ HOW I LIKE TO WORK</h3>
+      Build practical projects<br />
+      Break down complex problems<br />
+      Learn through experimentation<br />
+      Improve through feedback
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <em>Learn continuously. Build thoughtfully. Make technology matter.</em>
-</p>
+<div align="center">
+
+**Currently:** Exploring better ways to combine software, data and AI in real-world projects.
+
+<br />
+
+<em>Curiosity starts the work. Consistency moves it forward.</em>
+
+</div>
 
 ---
 
