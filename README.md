@@ -360,47 +360,45 @@ Contributed to project improvements associated with:
 ## 💼 Professional Experience
 
 <div align="center">
-  <p><strong>DATA ANALYTICS &nbsp; · &nbsp; BACKEND DEVELOPMENT &nbsp; · &nbsp; REAL-WORLD PROJECTS</strong></p>
-  <p>Internship experience across analytical workflows, API development and database-backed applications.</p>
+  <p><strong>DATA ANALYSIS &nbsp; · &nbsp; SOFTWARE DEVELOPMENT &nbsp; · &nbsp; PRACTICAL ENGINEERING</strong></p>
+  <p>Hands-on internship experience working with business data, backend systems, APIs and database-driven applications.</p>
 </div>
 
 <br />
 
 <table>
   <tr>
-    <td width="26%" valign="top">
-      <img src="https://img.shields.io/badge/01-CURRENT%20ROLE-059669?style=for-the-badge" alt="Current role" title="Current internship" />
-      <br /><br />
+    <td width="25%" valign="top">
+      <img src="https://img.shields.io/badge/01-CURRENT-059669?style=for-the-badge" alt="Current internship" title="Current internship" />
       <h3>VisioTechon Services</h3>
-      <strong>Data Analytics Intern</strong>
+      <strong>Data Analysis Intern</strong>
       <br /><br />
       <sub>October 2026 – December 2026</sub>
       <br />
       <sub>3-month internship</sub>
       <br /><br />
-      <img src="https://img.shields.io/badge/FOCUS-Analytics%20%26%20Reporting-047857?style=flat-square" alt="Analytics and reporting" title="Data analytics and reporting focus" />
+      <img src="https://img.shields.io/badge/FOCUS-Data%20Analysis-047857?style=flat-square" alt="Data analysis focus" title="Data analysis" />
     </td>
-    <td width="54%" valign="top">
-      <strong>ROLE OVERVIEW</strong>
-      <p>Supporting data analysis and business-oriented reporting, with a focus on organising information and communicating useful findings.</p>
-      <strong>KEY RESPONSIBILITIES</strong>
-      <ul>
-        <li>Support data analysis and business-oriented reporting activities.</li>
-        <li>Work with Excel-based data handling and website-related analysis tasks.</li>
-        <li>Organise and analyse information to communicate useful findings.</li>
-        <li>Translate business questions into structured analytical tasks.</li>
-      </ul>
-      <strong>TOOLS &amp; FOCUS AREAS</strong>
-      <br /><br />
-      <code>Microsoft Excel</code> <code>Data Analysis</code> <code>Data Handling</code> <code>Reporting</code>
+    <td width="49%" valign="top">
+      **Role overview**
+
+      Working on data analysis and reporting tasks to help organise information, identify useful patterns and communicate findings clearly.
+
+      **Key responsibilities**
+      - Prepare, organise and review datasets for analysis.
+      - Use spreadsheet-based workflows to support data handling and reporting.
+      - Analyse information and present clear, actionable observations.
+      - Support website-related analysis and other assigned business tasks.
+
+      **Tools & focus areas**
+
+      <code>Microsoft Excel</code> <code>Data Analysis</code> <code>Reporting</code> <code>Data Handling</code>
     </td>
-    <td width="20%" valign="middle">
+    <td width="26%" valign="middle">
       <div align="center">
-        <img width="100%" src="./assets/experience-analytics.svg" alt="Data analytics dashboard illustration with charts and trend line" title="Data analytics and reporting visual" />
-        <br />
-        <img src="https://img.shields.io/badge/FOCUS-Analytics-059669?style=flat-square" alt="Analytics focus" title="Data analytics focus" />
+        <img width="100%" src="./assets/experience-analytics.svg" alt="Data analytics dashboard illustration with charts and trend line" title="Data analysis and reporting" />
         <br /><br />
-        <img src="https://img.shields.io/badge/EXCEL-Reporting-047857?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel reporting" title="Excel-based analysis and reporting" />
+        <img src="https://img.shields.io/badge/WORKFLOW-Analysis%20%26%20Insights-059669?style=for-the-badge" alt="Analysis and insights workflow" />
       </div>
     </td>
   </tr>
@@ -410,44 +408,43 @@ Contributed to project improvements associated with:
 
 <table>
   <tr>
-    <td width="26%" valign="top">
-      <img src="https://img.shields.io/badge/02-PREVIOUS%20ROLE-2563EB?style=for-the-badge" alt="Previous role" title="Previous internship" />
-      <br /><br />
+    <td width="25%" valign="top">
+      <img src="https://img.shields.io/badge/02-PREVIOUS-2563EB?style=for-the-badge" alt="Previous internship" title="Previous internship" />
       <h3>Bluestock Fintech</h3>
       <strong>Software Development Engineer (SDE) Intern</strong>
       <br /><br />
       <sub>July 2025 – September 2025</sub>
       <br /><br />
-      <img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-1D4ED8?style=flat-square" alt="Backend engineering" title="Backend engineering focus" />
+      <img src="https://img.shields.io/badge/FOCUS-Backend%20Development-1D4ED8?style=flat-square" alt="Backend development focus" title="Backend development" />
     </td>
-    <td width="54%" valign="top">
-      <strong>ROLE OVERVIEW</strong>
-      <p>Contributed to backend development for an <strong>IPO web application and REST API</strong>, using Python, Django and PostgreSQL.</p>
-      <strong>KEY CONTRIBUTIONS</strong>
-      <ul>
-        <li>Developed backend components for the IPO web application.</li>
-        <li>Worked on API endpoints, server-side application logic and relational database integration.</li>
-        <li>Supported application performance and user-experience improvements.</li>
-      </ul>
-      <strong>TECHNOLOGY STACK</strong>
-      <br /><br />
-      <code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>REST APIs</code>
+    <td width="49%" valign="top">
+      **Role overview**
+
+      Contributed to the development of an IPO web application and its REST API, working across backend logic, database integration and application features.
+
+      **Key contributions**
+      - Developed and improved backend features using Django and Python.
+      - Worked on REST API endpoints and PostgreSQL database integration.
+      - Supported IPO listing, search, filtering and detail workflows.
+      - Contributed to application performance and user-experience improvements.
+
+      **Technology stack**
+
+      <code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>REST APIs</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
     </td>
-    <td width="20%" valign="middle">
+    <td width="26%" valign="middle">
       <div align="center">
-        <img width="100%" src="./assets/experience-backend.svg" alt="Backend API, application and relational database illustration" title="Backend development and API integration visual" />
-        <br />
-        <img src="https://img.shields.io/badge/35%25-API%20RESPONSE-1D4ED8?style=for-the-badge" alt="35 percent API response-time improvement" title="Reported API response-time improvement" />
+        <img width="100%" src="./assets/experience-backend.svg" alt="Backend API, application and relational database illustration" title="Backend engineering and API development" />
         <br /><br />
-        <img src="https://img.shields.io/badge/40%25-USER%20ENGAGEMENT-047857?style=for-the-badge" alt="40 percent user-engagement increase" title="Reported user-engagement increase" />
+        <img src="https://img.shields.io/badge/35%25-FASTER%20API-1D4ED8?style=for-the-badge" alt="Reported 35 percent API response-time improvement" title="Reported API response-time improvement" />
+        <br /><br />
+        <img src="https://img.shields.io/badge/40%25-HIGHER%20ENGAGEMENT-047857?style=for-the-badge" alt="Reported 40 percent user engagement increase" title="Reported user-engagement increase" />
       </div>
     </td>
   </tr>
 </table>
 
-<br />
-
-<sub>Note: The 35% API response-time improvement and 40% user-engagement increase are reported outcomes associated with the Bluestock Fintech internship project.</sub>
+<sub>Impact figures shown for Bluestock are reported project outcomes: 35% improvement in API response time and 40% increase in user engagement.</sub>
 
 <br />
 
