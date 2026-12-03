@@ -359,96 +359,47 @@ Contributed to project improvements associated with:
 
 ## 💼 Professional Experience
 
-<div align="center">
-  <p><strong>DATA ANALYSIS &nbsp; · &nbsp; SOFTWARE DEVELOPMENT &nbsp; · &nbsp; PRACTICAL ENGINEERING</strong></p>
-  <p>Hands-on internship experience working with business data, backend systems, APIs and database-driven applications.</p>
-</div>
+Building practical experience across **Data Analysis** and **Software Development** through industry internships and hands-on project work.
 
-<br />
+### <img src="https://img.shields.io/badge/01-CURRENT-059669?style=for-the-badge" alt="Current internship" /> &nbsp; VisioTechon Services
 
-<table>
-  <tr>
-    <td width="26%" valign="top">
-      <img src="https://img.shields.io/badge/01-CURRENT%20ROLE-059669?style=for-the-badge" alt="Current role" title="Current internship" />
-      <br /><br />
-      <h3>VisioTechon Services</h3>
-      <strong>Data Analysis Intern</strong>
-      <br /><br />
-      <sub>October 2026 – December 2026</sub>
-      <br />
-      <sub>3-month internship</sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/FOCUS-Data%20Analysis-047857?style=flat-square" alt="Data analysis focus" title="Data analysis" />
-    </td>
-    <td width="54%" valign="top">
-      <strong>ROLE OVERVIEW</strong>
-      <p>Working on data analysis and reporting tasks to organise information, identify useful patterns and communicate findings clearly.</p>
-      <strong>KEY RESPONSIBILITIES</strong>
-      <ul>
-        <li>Prepare, organise and review datasets for analysis.</li>
-        <li>Use spreadsheet-based workflows to support data handling and reporting.</li>
-        <li>Analyse information and present clear, actionable observations.</li>
-        <li>Support website-related analysis and other assigned business tasks.</li>
-      </ul>
-      <strong>TOOLS &amp; FOCUS AREAS</strong>
-      <br /><br />
-      <code>Microsoft Excel</code> <code>Data Analysis</code> <code>Reporting</code> <code>Data Handling</code>
-    </td>
-    <td width="20%" valign="middle">
-      <div align="center">
-        <img width="100%" src="./assets/experience-analytics.svg" alt="Data analytics dashboard illustration with charts and trend line" title="Data analysis and reporting" />
-        <br /><br />
-        <img src="https://img.shields.io/badge/WORKFLOW-Analysis%20%26%20Insights-059669?style=for-the-badge" alt="Analysis and insights workflow" title="Analysis and insights" />
-      </div>
-    </td>
-  </tr>
-</table>
+**Data Analysis Intern** &nbsp; · &nbsp; *October 2026 – December 2026*
 
-<br />
+Working on data analysis and reporting tasks to organise information, identify useful patterns and communicate findings clearly.
 
-<table>
-  <tr>
-    <td width="26%" valign="top">
-      <img src="https://img.shields.io/badge/02-PREVIOUS%20ROLE-2563EB?style=for-the-badge" alt="Previous role" title="Previous internship" />
-      <br /><br />
-      <h3>Bluestock Fintech</h3>
-      <strong>Software Development Engineer (SDE) Intern</strong>
-      <br /><br />
-      <sub>July 2025 – September 2025</sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-1D4ED8?style=flat-square" alt="Backend engineering" title="Backend engineering focus" />
-    </td>
-    <td width="54%" valign="top">
-      <strong>ROLE OVERVIEW</strong>
-      <p>Contributed to backend development for an <strong>IPO web application and REST API</strong>, using Python, Django and PostgreSQL.</p>
-      <strong>KEY CONTRIBUTIONS</strong>
-      <ul>
-        <li>Developed backend components and features for the IPO web application.</li>
-        <li>Worked on REST API endpoints, server-side logic and PostgreSQL integration.</li>
-        <li>Supported IPO listing, search, filtering and detail-page workflows.</li>
-        <li>Contributed to application performance and user-experience improvements.</li>
-      </ul>
-      <strong>TECHNOLOGY STACK</strong>
-      <br /><br />
-      <code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>REST APIs</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-    </td>
-    <td width="20%" valign="middle">
-      <div align="center">
-        <img width="100%" src="./assets/experience-backend.svg" alt="Backend API, application and relational database illustration" title="Backend development and API integration" />
-        <br /><br />
-        <img src="https://img.shields.io/badge/35%25-API%20RESPONSE-1D4ED8?style=for-the-badge" alt="35 percent API response-time improvement" title="Reported API response-time improvement" />
-        <br /><br />
-        <img src="https://img.shields.io/badge/40%25-USER%20ENGAGEMENT-047857?style=for-the-badge" alt="40 percent user-engagement increase" title="Reported user-engagement increase" />
-      </div>
-    </td>
-  </tr>
-</table>
+**What I work on**
+- Preparing, organising and reviewing datasets for analysis.
+- Using spreadsheet-based workflows to support data handling and reporting.
+- Analysing information and presenting clear, actionable observations.
+- Supporting website-related analysis and other assigned business tasks.
 
-<br />
+**Tools & focus areas**
 
-<sub>Note: The 35% API response-time improvement and 40% user-engagement increase are reported outcomes associated with the Bluestock Fintech internship project.</sub>
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" /> <img src="https://img.shields.io/badge/Data%20Analysis-0F766E?style=flat-square" alt="Data Analysis" /> <img src="https://img.shields.io/badge/Reporting-2563EB?style=flat-square" alt="Reporting" /> <img src="https://img.shields.io/badge/Data%20Handling-475569?style=flat-square" alt="Data Handling" />
 
-<br />
+---
+
+### <img src="https://img.shields.io/badge/02-PREVIOUS-2563EB?style=for-the-badge" alt="Previous internship" /> &nbsp; Bluestock Fintech
+
+**Software Development Engineer (SDE) Intern** &nbsp; · &nbsp; *July 2025 – September 2025*
+
+Contributed to the development of an **IPO web application and REST API**, working with backend logic, database integration and application features.
+
+**Key contributions**
+- Developed backend components and features using Python and Django.
+- Worked on REST API endpoints and PostgreSQL database integration.
+- Supported IPO listing, search, filtering and detail-page workflows.
+- Contributed to application performance and user-experience improvements.
+
+**Technology stack**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/REST%20API-6B7280?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**Project impact**
+
+<img src="https://img.shields.io/badge/35%25-API%20Response%20Time%20Improvement-2563EB?style=for-the-badge" alt="35 percent API response-time improvement" /> &nbsp; <img src="https://img.shields.io/badge/40%25-User%20Engagement%20Increase-059669?style=for-the-badge" alt="40 percent user engagement increase" />
+
+<sub>Impact figures reflect the reported outcomes associated with the Bluestock Fintech project.</sub>
 
 ---
 
