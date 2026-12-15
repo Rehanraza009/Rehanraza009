@@ -1,43 +1,29 @@
-name: Build Pixel-Square Profile
+name: Legacy Pixel-Square Profile Builder (manual only)
 
 on:
-  schedule:
-    - cron: "30 3 * * *" # 09:00 Asia/Kolkata
   workflow_dispatch:
-  push:
-    paths:
-      - "profile/config.json"
-      - "profile/build.mjs"
-      - ".github/workflows/pixel-profile.yml"
 
 permissions:
   contents: write
 
-concurrency:
-  group: pixel-square-profile
-  cancel-in-progress: false
-
 jobs:
-  build:
+  manual-build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Fetch live GitHub data and generate cards
+      - name: Build legacy cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node profile/build.mjs
-      - name: Commit generated cards and README
+      - name: Commit legacy card assets only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md profile/cards profile/data
+          git add profile/cards profile/data
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh pixel-square profile cards"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git commit -m "Refresh legacy profile card assets"
+            git push
           fi
