@@ -1,15 +1,13 @@
 <div align="center">
 
-# Rehan Raza
+<img src="./docs/profile-banner.svg" width="100%" alt="Rehan Raza — Data Science, AI/ML and Software Engineering"/>
 
-**Data Science · AI/ML · Software Engineering**
+[![OPEN INTERACTIVE PROFILE](https://img.shields.io/badge/OPEN-INTERACTIVE%20PROFILE-6C151E?style=for-the-badge)](https://rehanraza009.github.io/Rehanraza009/)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-VISIT-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
+[![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
 
-B.Tech Computer Science & Engineering (Data Science) · Galgotias University · Class of 2027
-
-[![Open Interactive Profile](https://img.shields.io/badge/OPEN-INTERACTIVE%20PROFILE-6C151E?style=for-the-badge)](https://rehanraza009.github.io/Rehanraza009/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
+**[↗ ENTER THE INTERACTIVE PROFILE — 3D CONTRIBUTION CITY · LIVE STATS · FISH TANK](https://rehanraza009.github.io/Rehanraza009/)**
 
 </div>
 
@@ -60,8 +58,8 @@ AWS Technical Essentials · Data Engineering on AWS – Foundations · AWS ML En
 
 <div align="center">
 
-**The interactive profile includes the animated hero, personalised 3D avatar, project posters, toolkit, contribution city, GitHub statistics, language mix and contribution aquarium.**
+**The full interactive experience lives on GitHub Pages.** The README is a recruiter-friendly snapshot; open the interactive profile for animated sections, the contribution city and the aquarium.
 
-[Open Rehan’s Interactive GitHub Profile →](https://rehanraza009.github.io/Rehanraza009/)
+[OPEN INTERACTIVE PROFILE ↗](https://rehanraza009.github.io/Rehanraza009/)
 
 </div>
