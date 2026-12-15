@@ -1,0 +1,406 @@
+{
+  "profile": {
+    "name": "Rehan Raza",
+    "username": "Rehanraza009",
+    "tagline": "From data to insights. From ideas to applications.",
+    "headline": "DATA SCIENCE  /  AI & ML  /  SOFTWARE DEVELOPMENT",
+    "about": "B.Tech Computer Science and Engineering student specialising in Data Science at Galgotias University, graduating in 2027. Interested in data analytics, machine learning, AI applications and software engineering. I use Python, SQL, Java and modern development tools to explore data, build applications and solve practical problems.",
+    "university": "Galgotias University",
+    "degree": "B.Tech CSE · Data Science",
+    "graduation": "2027",
+    "cgpa": "8.3",
+    "email": "099rehan@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rehan-raza-b45bb630",
+    "portfolio": "https://rehanraza009.github.io/portfolios/#hero",
+    "certRepo": "https://github.com/Rehanraza009/My-Certification"
+  },
+  "activity": [
+    [
+      "BUILDING",
+      "SatQuery-AI · satellite imagery intelligence"
+    ],
+    [
+      "DEVELOPING",
+      "RideMesh · smart carpooling workflows"
+    ],
+    [
+      "LEARNING",
+      "Cloud, data engineering and GeoAI"
+    ],
+    [
+      "COMPLETED",
+      "IIRS–ISRO · AI/ML for Geodata Analysis"
+    ]
+  ],
+  "projects": [
+    [
+      "satquery",
+      "SatQuery-AI",
+      "FEATURED · REMOTE SENSING",
+      "AI-powered multimodal satellite imagery intelligence. Ask natural-language questions about satellite imagery and explore multi-temporal changes across optical and SAR data.",
+      [
+        "Visual question answering",
+        "Siamese U-Net change detection",
+        "Optical and SAR processing",
+        "Model and task routing"
+      ],
+      [
+        "Next.js",
+        "FastAPI",
+        "Python",
+        "PyTorch",
+        "Hugging Face"
+      ],
+      "https://github.com/Rehanraza009/SatQuery-AI",
+      "https://sat-query-ai-pink.vercel.app/login",
+      "#38BDF8"
+    ],
+    [
+      "crimintel",
+      "CrimIntel",
+      "SIH PROBLEM STATEMENT · SIH26189",
+      "Investigation-support concept organising fragmented records into connected, explainable entities and relationships using a temporal knowledge graph.",
+      [
+        "Entity and relationship extraction",
+        "Entity resolution",
+        "Temporal knowledge graph",
+        "Evidence provenance"
+      ],
+      [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "NLP"
+      ],
+      "https://github.com/Rehanraza009/CrimIntel",
+      "",
+      "#A78BFA"
+    ],
+    [
+      "ridemesh",
+      "RideMesh",
+      "MOBILITY TECH",
+      "Dynamic carpooling app helping people travelling in similar directions discover compatible rides using route overlap, timing, detours and seat availability.",
+      [
+        "Route compatibility",
+        "Time and seat matching",
+        "Pickup-point planning",
+        "Ride coordination"
+      ],
+      [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Capacitor",
+        "Firebase",
+        "OpenStreetMap"
+      ],
+      "https://github.com/Rehanraza009/RideMesh",
+      "",
+      "#34D399"
+    ],
+    [
+      "kisansetu",
+      "KisanSetu",
+      "AGRITECH · ANDROID",
+      "Digital marketplace concept connecting farmers, customers and delivery partners, with product listings and agricultural information.",
+      [
+        "Farmer product listings",
+        "Customer ordering",
+        "Delivery workflows",
+        "Crop information"
+      ],
+      [
+        "Java",
+        "Android",
+        "Firebase",
+        "OpenStreetMap",
+        "OSMDroid"
+      ],
+      "https://github.com/Rehanraza009/KisanSetu",
+      "",
+      "#FBBF24"
+    ],
+    [
+      "stock",
+      "Machine Learning Stock Analysis",
+      "DATA SCIENCE",
+      "Full-stack stock-analysis app combining a Next.js interface, backend API routes and Python machine-learning scripts to explore market data.",
+      [
+        "Stock data exploration",
+        "Machine-learning scripts",
+        "Backend API routes"
+      ],
+      [
+        "Next.js",
+        "React",
+        "Node.js",
+        "Python",
+        "SQL"
+      ],
+      "https://github.com/Rehanraza009/machine-learning-stock-analysis",
+      "",
+      "#38BDF8"
+    ],
+    [
+      "testhub",
+      "TestHub — Online Examination System",
+      "EDTECH",
+      "Web-based examination platform with admin and student workflows for exam creation, questions, assessments, authentication and results.",
+      [
+        "Admin and student workflows",
+        "Question management",
+        "Timed assessments",
+        "Result viewing"
+      ],
+      [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Firebase"
+      ],
+      "https://github.com/Rehanraza009/TestHub",
+      "",
+      "#A78BFA"
+    ],
+    [
+      "ipo",
+      "IPO Web Application",
+      "FINTECH · BLUESTOCK",
+      "IPO-focused web application and REST API development contributed to during the Bluestock Fintech internship.",
+      [
+        "IPO listing workflows",
+        "REST API endpoints",
+        "Search and filtering",
+        "PostgreSQL integration"
+      ],
+      [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "https://github.com/Rehanraza009/ipo-web-app-Final",
+      "",
+      "#0EA5E9"
+    ],
+    [
+      "jarvis",
+      "JARVIS — Desktop Voice Assistant",
+      "AI & AUTOMATION",
+      "Python desktop assistant with multilingual voice interaction, hands-free conversation modes and Windows application automation.",
+      [
+        "Voice interaction",
+        "Text-to-speech",
+        "Hands-free mode",
+        "Windows automation"
+      ],
+      [
+        "Python",
+        "PySide6",
+        "Speech Recognition",
+        "Text-to-Speech"
+      ],
+      "https://github.com/Rehanraza009/JARVIS",
+      "",
+      "#F472B6"
+    ]
+  ],
+  "experience": [
+    [
+      "visio",
+      "VisioTechon Services",
+      "Data Analytics Intern",
+      "October 2026 – December 2026",
+      "Supported data analysis and business-oriented reporting activities, organising information and communicating useful findings.",
+      [
+        "Data analysis and business reporting",
+        "Excel-based data handling and website-related analysis",
+        "Organising information and communicating findings"
+      ],
+      [
+        "Microsoft Excel",
+        "Data Analysis",
+        "Data Handling",
+        "Reporting"
+      ],
+      [],
+      "#34D399"
+    ],
+    [
+      "bluestock",
+      "Bluestock Fintech",
+      "Software Development Engineer (SDE) Intern",
+      "July 2025 – September 2025",
+      "Contributed to backend development for an IPO web application and REST API using Python, Django and PostgreSQL.",
+      [
+        "Backend components for the IPO web application",
+        "API endpoints and server-side application logic",
+        "Relational database integration and application improvements"
+      ],
+      [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      [
+        [
+          "35%",
+          "API response-time improvement"
+        ],
+        [
+          "40%",
+          "User engagement increase"
+        ]
+      ],
+      "#60A5FA"
+    ]
+  ],
+  "skills": [
+    [
+      "Python",
+      "Programming",
+      "#3776AB"
+    ],
+    [
+      "Java",
+      "Programming",
+      "#ED8B00"
+    ],
+    [
+      "JavaScript",
+      "Programming",
+      "#D6A500"
+    ],
+    [
+      "TypeScript",
+      "Programming",
+      "#3178C6"
+    ],
+    [
+      "Pandas",
+      "Analytics",
+      "#7952B3"
+    ],
+    [
+      "NumPy",
+      "Analytics",
+      "#2563EB"
+    ],
+    [
+      "Excel",
+      "Analytics",
+      "#217346"
+    ],
+    [
+      "Power BI",
+      "Analytics",
+      "#D4A900"
+    ],
+    [
+      "SQL",
+      "Analytics",
+      "#0E7490"
+    ],
+    [
+      "Scikit-learn",
+      "AI & ML",
+      "#F7931E"
+    ],
+    [
+      "TensorFlow",
+      "AI & ML",
+      "#FF6F00"
+    ],
+    [
+      "PyTorch",
+      "AI & ML",
+      "#EE4C2C"
+    ],
+    [
+      "Django",
+      "Web",
+      "#092E20"
+    ],
+    [
+      "React",
+      "Web",
+      "#0891B2"
+    ],
+    [
+      "Next.js",
+      "Web",
+      "#475569"
+    ],
+    [
+      "MySQL",
+      "Cloud & Tools",
+      "#4479A1"
+    ],
+    [
+      "PostgreSQL",
+      "Cloud & Tools",
+      "#4169E1"
+    ],
+    [
+      "Firebase",
+      "Cloud & Tools",
+      "#F59E0B"
+    ],
+    [
+      "AWS",
+      "Cloud & Tools",
+      "#D97706"
+    ],
+    [
+      "Git / GitHub",
+      "Tools",
+      "#64748B"
+    ]
+  ],
+  "certs": [
+    [
+      "AWS Technical Essentials",
+      "Amazon Web Services",
+      "August 2026"
+    ],
+    [
+      "Data Engineering on AWS – Foundations",
+      "Amazon Web Services",
+      "August 2026"
+    ],
+    [
+      "AWS ML Engineer Associate Curriculum Overview",
+      "Amazon Web Services",
+      "August 2026"
+    ],
+    [
+      "AI/ML for Geodata Analysis",
+      "IIRS · ISRO",
+      "Completed"
+    ],
+    [
+      "Database Design",
+      "Oracle Academy",
+      ""
+    ],
+    [
+      "Alpha DSA with Java",
+      "Apna College",
+      ""
+    ],
+    [
+      "Data Science using Java",
+      "Galgotias University",
+      ""
+    ],
+    [
+      "Design Thinking",
+      "IIT Madras",
+      ""
+    ]
+  ]
+}
