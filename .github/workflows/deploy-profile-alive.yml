@@ -27,20 +27,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Verify Pages setup token
-        env:
-          PAGES_ENABLEMENT_TOKEN: ${{ secrets.PAGES_ENABLEMENT_TOKEN }}
-        run: |
-          if [ -z "$PAGES_ENABLEMENT_TOKEN" ]; then
-            echo "::error::Add a repository secret named PAGES_ENABLEMENT_TOKEN. Use a fine-grained PAT with Pages read/write access for this repository."
-            exit 1
-          fi
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          token: ${{ secrets.PAGES_ENABLEMENT_TOKEN }}
-          enablement: true
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
