@@ -2,64 +2,290 @@
 
 <img src="./docs/profile-banner.svg" width="100%" alt="Rehan Raza — Data Science, AI/ML and Software Engineering"/>
 
-[![OPEN INTERACTIVE PROFILE](https://img.shields.io/badge/OPEN-INTERACTIVE%20PROFILE-6C151E?style=for-the-badge)](https://rehanraza009.github.io/Rehanraza009/)
+**B.Tech Computer Science & Engineering · Data Science · Galgotias University · Class of 2027**
+
+[![INTERACTIVE PROFILE](https://img.shields.io/badge/INTERACTIVE_PROFILE-OPEN-6C151E?style=for-the-badge)](https://rehanraza009.github.io/Rehanraza009/)
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-VISIT-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
 [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
 
-**[↗ ENTER THE INTERACTIVE PROFILE — 3D CONTRIBUTION CITY · LIVE STATS · FISH TANK](https://rehanraza009.github.io/Rehanraza009/)**
+[**Explore the interactive experience — contribution city · live stats · aquarium ↗**](https://rehanraza009.github.io/Rehanraza009/)
 
 </div>
 
 ---
 
-## About
+## 👋 About Me
 
-I’m a Computer Science & Engineering undergraduate specialising in Data Science at Galgotias University, graduating in 2027. I’m interested in data analytics, machine learning, AI applications and software engineering, and I enjoy building practical applications that connect data with useful products.
+I’m a Computer Science & Engineering undergraduate specialising in **Data Science** at Galgotias University, graduating in **2027**. I’m interested in data analytics, machine learning, AI applications and software engineering. I enjoy building practical applications that connect data with useful products.
 
-## Highlights
+| Focus | Details |
+|---|---|
+| **Education** | B.Tech CSE · Data Science — Galgotias University |
+| **Graduation** | 2027 |
+| **Career interests** | Data Analyst · Data Scientist · AI/ML Engineer · Software Developer |
+| **Community** | Google Gemini Student Ambassador |
 
-- **Smart India Hackathon 2026:** Team SatVision selected among the Top 51 teams from 150 participating teams.
-- **Bluestock Fintech:** Reported 35% improvement in API response time and 40% increase in user engagement during the internship project.
-- **Google Gemini Student Ambassador.**
-- **IIRS / ISRO:** Completed AI/ML for Geodata Analysis.
+## ✨ Highlights
 
-## Selected Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | Description | Links |
-|---|---|---|
-| **SatQuery-AI** | Multimodal satellite imagery intelligence with natural-language question answering and change-analysis workflows. | [Repository](https://github.com/Rehanraza009/SatQuery-AI) · [Live demo](https://sat-query-ai-pink.vercel.app/login) |
-| **CrimIntel** | Investigation-support concept using entity relationships, temporal knowledge graphs and evidence provenance. | [Repository](https://github.com/Rehanraza009/CrimIntel) |
-| **RideMesh** | Route-aware carpooling and ride-matching application. | [Repository](https://github.com/Rehanraza009/RideMesh) |
-| **KisanSetu** | Farmer-to-customer digital marketplace concept. | [Repository](https://github.com/Rehanraza009/KisanSetu) |
-| **TestHub** | Online examination system with admin and student workflows. | [Repository](https://github.com/Rehanraza009/TestHub) |
-| **JARVIS** | Desktop voice assistant with multilingual interaction and Windows automation. | [Repository](https://github.com/Rehanraza009/JARVIS) |
+**🏆 Smart India Hackathon 2026**
 
-## Experience
+Team SatVision selected among the **Top 51 teams from 150 participating teams**.
 
-- **VisioTechon Services** — Data Analytics Intern · October 2026 – December 2026.
-- **Bluestock Fintech** — Software Development Engineer Intern · July 2025 – September 2025.
+</td>
+<td width="50%" valign="top">
 
-## Technical Skills
+**📈 Bluestock Fintech**
 
-**Programming:** Python, Java, C/C++, JavaScript, TypeScript  
-**Data & Analytics:** Pandas, NumPy, Excel, Power BI, SQL  
-**AI & ML:** Scikit-learn, TensorFlow, PyTorch  
-**Web & Backend:** React, Next.js, Django, REST APIs  
-**Cloud & Tools:** AWS, Firebase, MySQL, PostgreSQL, Git, GitHub
+Reported **35% API response-time improvement** and **40% increase in user engagement** during the internship project.
 
-## Certifications & Learning
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-AWS Technical Essentials · Data Engineering on AWS – Foundations · AWS ML Engineer Associate Curriculum Overview · AI/ML for Geodata Analysis (IIRS / ISRO) · Database Design (Oracle Academy) · Alpha DSA with Java (Apna College) · Data Science using Java (Galgotias University) · Design Thinking (IIT Madras).
+**🌍 IIRS / ISRO**
 
-[Browse all certificates →](https://github.com/Rehanraza009/My-Certification)
+Completed **AI/ML for Geodata Analysis**.
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 Google Gemini**
+
+Selected as a **Google Gemini Student Ambassador**.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Selected Projects
+
+<p align="center"><strong>AI & DATA · INTELLIGENT SYSTEMS · MOBILITY · AGRITECH</strong></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰️ SatQuery-AI
+
+**Multimodal Satellite Imagery Intelligence**
+
+A remote-sensing platform for natural-language question answering and multi-temporal change analysis across optical and SAR imagery.
+
+**Tech:** Next.js · FastAPI · Python · PyTorch
+
+[Repository ↗](https://github.com/Rehanraza009/SatQuery-AI) · [Live demo ↗](https://sat-query-ai-pink.vercel.app/login)
+
+</td>
+<td width="50%" valign="top">
+
+### 🕵️ CrimIntel
+
+**AI-Powered Criminal Network Analysis**
+
+An investigation-support concept using entity relationships, temporal knowledge graphs and evidence provenance.
+
+**Tech:** Next.js · React · TypeScript · Supabase
+
+[Repository ↗](https://github.com/Rehanraza009/CrimIntel)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚘 RideMesh
+
+**Smart Carpooling & Ride Matching**
+
+A mobility application for discovering compatible rides using route overlap, timing, detours and seat availability.
+
+**Tech:** React · JavaScript · Capacitor · Firebase
+
+[Repository ↗](https://github.com/Rehanraza009/RideMesh)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 KisanSetu
+
+**Digital Farmer-to-Customer Marketplace**
+
+An Agritech marketplace concept connecting farmers, customers and delivery partners.
+
+**Tech:** Java · Android · Firebase
+
+[Repository ↗](https://github.com/Rehanraza009/KisanSetu)
+
+</td>
+</tr>
+</table>
+
+### ✦ More Projects
+
+<p align="center"><sub>Additional builds across Data Science, EdTech, FinTech and AI automation.</sub></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rehanraza009/machine-learning-stock-analysis">
+<img src="./assets/project-posters/stock-analysis.svg" width="100%" alt="Machine Learning Stock Analysis poster"/>
+</a>
+
+**📈 Machine Learning Stock Analysis**
+
+Full-stack stock-analysis application combining a Next.js interface, backend API routes and Python-based machine-learning scripts.
+
+<sub>DATA SCIENCE · NEXT.JS · PYTHON · SQL</sub>
+
+[View repository ↗](https://github.com/Rehanraza009/machine-learning-stock-analysis)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rehanraza009/TestHub">
+<img src="./assets/project-posters/testhub.svg" width="100%" alt="TestHub online examination management poster"/>
+</a>
+
+**📝 TestHub — Online Examination System**
+
+Web-based examination platform with admin and student workflows for exam creation, question management, assessments and results.
+
+<sub>EDTECH · HTML · CSS · JAVASCRIPT · FIREBASE</sub>
+
+[View repository ↗](https://github.com/Rehanraza009/TestHub)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rehanraza009/ipo-web-app-Final">
+<img src="./assets/project-posters/ipo-web-app.svg" width="100%" alt="IPO Web Application poster"/>
+</a>
+
+**📊 IPO Web Application**
+
+IPO-focused web application and REST API development contributed to during the Bluestock Fintech internship.
+
+<sub>FINTECH · PYTHON · DJANGO · POSTGRESQL</sub>
+
+[View repository ↗](https://github.com/Rehanraza009/ipo-web-app-Final)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rehanraza009/JARVIS">
+<img src="./assets/project-posters/jarvis.svg" width="100%" alt="JARVIS desktop voice assistant poster"/>
+</a>
+
+**🤖 JARVIS — Desktop Voice Assistant**
+
+Python desktop assistant with multilingual voice interaction, hands-free conversation modes and Windows application automation.
+
+<sub>AI & AUTOMATION · PYTHON · PYSIDE6</sub>
+
+[View repository ↗](https://github.com/Rehanraza009/JARVIS)
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Professional Experience
+
+<table>
+<tr>
+<td width="35%" valign="top">
+
+**VisioTechon Services**
+
+Data Analytics Intern
+
+October 2026 – December 2026
+
+</td>
+<td valign="top">
+
+- Supported data analysis and business-oriented reporting activities.
+- Worked with Excel-based data handling and website-related analysis tasks.
+- Organised information and communicated useful findings.
+
+</td>
+</tr>
+<tr>
+<td width="35%" valign="top">
+
+**Bluestock Fintech**
+
+Software Development Engineer (SDE) Intern
+
+July 2025 – September 2025
+
+</td>
+<td valign="top">
+
+- Contributed to backend components for an IPO web application.
+- Worked on REST API endpoints, server-side logic and PostgreSQL integration.
+- Supported API performance and user-experience improvements.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Programming** | Python · Java · C/C++ · JavaScript · TypeScript |
+| **Data & Analytics** | Pandas · NumPy · Excel · Power BI · SQL · Matplotlib |
+| **AI & Machine Learning** | Scikit-learn · TensorFlow · PyTorch · Transformers |
+| **Web & Backend** | React · Next.js · Django · FastAPI · REST APIs · HTML · CSS |
+| **Database & Cloud** | MySQL · PostgreSQL · SQLite · Firebase · AWS |
+| **Tools** | Git · GitHub · Android Studio · Jupyter Notebook |
+
+---
+
+## 🎓 Certifications & Professional Learning
+
+**Cloud Computing & Data Engineering**
+- AWS Technical Essentials — Amazon Web Services · August 2026
+- Data Engineering on AWS – Foundations — Amazon Web Services · August 2026
+- AWS ML Engineer Associate Curriculum Overview — Amazon Web Services · August 2026
+
+**Geospatial AI**
+- AI/ML for Geodata Analysis — Indian Institute of Remote Sensing (IIRS), ISRO · Completed
+
+**Programming & Database**
+- Database Design — Oracle Academy
+- Alpha DSA with Java — Apna College
+- Data Science using Java — Galgotias University
+
+**Design & Innovation**
+- Design Thinking — IIT Madras
+
+<p align="center">
+
+[![BROWSE CERTIFICATES](https://img.shields.io/badge/BROWSE-ALL%20CERTIFICATES-0F3D3A?style=for-the-badge&logo=github&logoColor=F5DABF)](https://github.com/Rehanraza009/My-Certification)
+
+</p>
 
 ---
 
 <div align="center">
 
-**The full interactive experience lives on GitHub Pages.** The README is a recruiter-friendly snapshot; open the interactive profile for animated sections, the contribution city and the aquarium.
+### Let’s Connect
 
-[OPEN INTERACTIVE PROFILE ↗](https://rehanraza009.github.io/Rehanraza009/)
+[![GITHUB](https://img.shields.io/badge/GITHUB-PROFILE-6C151E?style=for-the-badge&logo=github&logoColor=F5DABF)](https://github.com/Rehanraza009)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-VISIT-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
+[![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
+
+**[OPEN INTERACTIVE PROFILE ↗](https://rehanraza009.github.io/Rehanraza009/)**
+
+<sub>Built with curiosity · Focused on data, AI and useful software</sub>
 
 </div>
