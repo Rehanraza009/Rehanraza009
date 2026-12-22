@@ -195,40 +195,64 @@ Python desktop assistant with multilingual voice interaction, hands-free convers
 
 ## 💼 Professional Experience
 
+<p align="center"><sub>INTERNSHIPS · DATA ANALYTICS · BACKEND DEVELOPMENT · PRODUCT ENGINEERING</sub></p>
+
 <table>
 <tr>
-<td width="35%" valign="top">
+<td width="50%" valign="top">
 
-**VisioTechon Services**
+### 🟢 VisioTechon Services
 
-Data Analytics Intern
+**Data Analytics Intern**
 
-October 2026 – December 2026
+<sub>OCT 2026 – DEC 2026 · 3-MONTH INTERNSHIP</sub>
 
-</td>
-<td valign="top">
+---
 
-- Supported data analysis and business-oriented reporting activities.
-- Worked with Excel-based data handling and website-related analysis tasks.
+**Role focus**
+
+Supported data analysis and business-oriented reporting, helping organise information into clear findings for operational use.
+
+**Key contributions**
+- Worked with Excel-based data handling and analysis.
+- Supported website-related analysis and reporting tasks.
 - Organised information and communicated useful findings.
+- Translated business questions into structured analytical tasks.
+
+**Tools & focus areas**
+
+`Data Analysis` `Microsoft Excel` `Data Handling` `Reporting`
 
 </td>
-</tr>
-<tr>
-<td width="35%" valign="top">
+<td width="50%" valign="top">
 
-**Bluestock Fintech**
+### 🔵 Bluestock Fintech
 
-Software Development Engineer (SDE) Intern
+**Software Development Engineer (SDE) Intern**
 
-July 2025 – September 2025
+<sub>JUL 2025 – SEP 2025 · REMOTE</sub>
 
-</td>
-<td valign="top">
+---
 
-- Contributed to backend components for an IPO web application.
-- Worked on REST API endpoints, server-side logic and PostgreSQL integration.
-- Supported API performance and user-experience improvements.
+**Role focus**
+
+Contributed to backend development for an IPO web application, working across API development, application logic and database integration.
+
+**Key contributions**
+- Developed and supported backend components for the IPO application.
+- Worked on REST API endpoints and server-side application logic.
+- Integrated application workflows with PostgreSQL.
+- Contributed to reported improvements in API response time and user engagement.
+
+**Project outcomes**
+
+| API response time | User engagement |
+|:---:|:---:|
+| **35% improvement** | **40% increase** |
+
+**Technology**
+
+`Python` `Django` `PostgreSQL` `REST APIs`
 
 </td>
 </tr>
