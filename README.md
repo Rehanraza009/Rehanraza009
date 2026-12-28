@@ -65,6 +65,14 @@ Selected as a **Google Gemini Student Ambassador**.
 
 ---
 
+## 📊 GitHub Activity & Contribution Streak
+
+<p align="center">
+  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution activity showing total contributions, current streak and longest streak"/>
+</p>
+
+<p align="center"><sub>Contribution streak and totals refresh automatically each day through GitHub Actions.</sub></p>
+
 ## 🚀 Selected Projects
 
 <p align="center"><strong>AI & DATA · INTELLIGENT SYSTEMS · MOBILITY · AGRITECH</strong></p>
