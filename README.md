@@ -65,7 +65,6 @@ Selected as a **Google Gemini Student Ambassador**.
 
 ---
 
-
 ## 💼 Professional Experience
 
 <p align="center"><sub>INTERNSHIPS · DATA ANALYTICS · BACKEND DEVELOPMENT · PRODUCT ENGINEERING</sub></p>
@@ -188,14 +187,6 @@ Contributed to backend development for an IPO web application, working across AP
 </div>
 
 ---
-
-## 📊 GitHub Activity & Contribution Streak
-
-<p align="center">
-  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution activity showing total contributions, current streak and longest streak"/>
-</p>
-
-<p align="center"><sub>Contribution streak and totals refresh automatically each day through GitHub Actions.</sub></p>
 
 ## 🚀 Selected Projects
 
@@ -324,3 +315,13 @@ Python desktop assistant with multilingual voice interaction, hands-free convers
 </table>
 
 ---
+
+---
+
+## 📊 GitHub Activity & Contribution Streak
+
+<p align="center">
+  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution activity showing total contributions, current streak and longest streak"/>
+</p>
+
+<p align="center"><sub>Contribution streak and totals refresh automatically each day through GitHub Actions.</sub></p>
