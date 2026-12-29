@@ -7,7 +7,7 @@
 **B.Tech Computer Science & Engineering · Data Science · Galgotias University · Class of 2027**
 
 [![INTERACTIVE PROFILE](https://img.shields.io/badge/INTERACTIVE_PROFILE-OPEN-6C151E?style=for-the-badge)](https://rehanraza009.github.io/Rehanraza009/)
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb6306/)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-VISIT-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
 [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
 
@@ -151,7 +151,7 @@ An Agritech marketplace concept connecting farmers, customers and delivery partn
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Rehanraza009/machine-learning-stock-analysis">
-<img src="./assets/project-posters/stock-analysis.svg" width="100%" alt="Machine Learning Stock Analysis poster"/>
+<img src="./assets/readme-project-stock.svg" width="100%" alt="Machine Learning Stock Analysis poster"/>
 </a>
 
 **📈 Machine Learning Stock Analysis**
@@ -338,7 +338,7 @@ Contributed to backend development for an IPO web application, working across AP
 <div align="center">
 
 [![GITHUB](https://img.shields.io/badge/GITHUB-PROFILE-6C151E?style=for-the-badge&logo=github&logoColor=F5DABF)](https://github.com/Rehanraza009)
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb630)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0F3D3A?style=for-the-badge&logo=linkedin&logoColor=F5DABF)](https://www.linkedin.com/in/rehan-raza-b45bb6306/)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-VISIT-0F3D3A?style=for-the-badge)](https://rehanraza009.github.io/portfolios/#hero)
 [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-6C151E?style=for-the-badge&logo=gmail&logoColor=F5DABF)](mailto:099rehan@gmail.com)
 
