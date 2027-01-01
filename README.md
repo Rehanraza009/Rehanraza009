@@ -212,28 +212,30 @@ Python desktop assistant with multilingual voice interaction, hands-free convers
 
 ## Professional Experience
 
-<p align="center">Expand Key contributions to see the work behind each role.</p>
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<p align="center"><img src="./assets/readme-motion-experience-analytics.svg" width="180" alt="Analytics illustration"/></p>
+<p align="center"><img src="./assets/readme-motion-experience-analytics.svg" width="230" alt="Animated data analytics dashboard illustration"/></p>
 
 ### 🟢 VisioTechon Services
 
 **Data Analytics Intern**
 
-<sub>OCT 2026 – DEC 2026 · 3-MONTH INTERNSHIP</sub>
+<sub>OCT 2026 – DEC 2026 · 3 MONTHS</sub>
 
----
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-0F3D3A?style=flat-square) ![Business Reporting](https://img.shields.io/badge/Business-Reporting-0F3D3A?style=flat-square)
 
 **Role focus**
 
 Supported data analysis and business-oriented reporting, helping organise information into clear findings for operational use.
 
+**Tools & technologies**
+
+`Microsoft Excel` `Data Analysis` `Data Handling` `Reporting`
+
 <details>
-<summary title="Click to reveal the detailed internship responsibilities"><b>Key contributions</b></summary>
+<summary title="Expand VisioTechon internship responsibilities"><b>Key contributions</b></summary>
 
 - Worked with Excel-based data handling and analysis.
 - Supported website-related analysis and reporting tasks.
@@ -242,44 +244,38 @@ Supported data analysis and business-oriented reporting, helping organise inform
 
 </details>
 
-**Tools & focus areas**
-
-`Data Analysis` `Microsoft Excel` `Data Handling` `Reporting`
-
 </td>
 <td width="50%" valign="top">
 
-<p align="center"><img src="./assets/readme-motion-experience-backend.svg" width="180" alt="API and database illustration"/></p>
+<p align="center"><img src="./assets/readme-motion-experience-backend.svg" width="230" alt="Animated backend API and database illustration"/></p>
 
 ### 🔵 Bluestock Fintech
 
 **Software Development Engineer (SDE) Intern**
 
-<sub>JUL 2025 – SEP 2025 · REMOTE</sub>
+<sub>JUL 2025 – SEP 2025 · 3 MONTHS · REMOTE</sub>
 
----
+![35% reported API response-time improvement](https://img.shields.io/badge/API%20response-35%25%20faster-6C151E?style=flat-square) ![40% reported engagement increase](https://img.shields.io/badge/User%20engagement-%2B40%25-0F3D3A?style=flat-square)
 
 **Role focus**
 
 Contributed to backend development for an IPO web application, working across API development, application logic and database integration.
 
+**Tools & technologies**
+
+`Python` `Django` `PostgreSQL` `REST APIs`
+
 <details>
-<summary title="Click to reveal the detailed internship responsibilities"><b>Key contributions</b></summary>
+<summary title="Expand Bluestock internship responsibilities"><b>Key contributions & outcomes</b></summary>
 
 - Developed and supported backend components for the IPO application.
 - Worked on REST API endpoints and server-side application logic.
 - Integrated application workflows with PostgreSQL.
-- Contributed to reported improvements in API response time and user engagement.
+- Contributed to a reported **35% API response-time improvement** and **40% increase in user engagement**.
 
 </details>
 
-**Project outcomes**
-
-**35%** reported API response-time improvement · **40%** reported user engagement increase
-
-**Technology**
-
-`Python` `Django` `PostgreSQL` `REST APIs`
+[View IPO project ↗](https://github.com/Rehanraza009/ipo-web-app-Final "Explore the IPO web application and REST APIs")
 
 </td>
 </tr>
