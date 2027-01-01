@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://rehanraza009.github.io/Rehanraza009/" title="Open the full interactive portfolio — contribution city, live stats and aquarium"><img src="./assets/readme-hero-animated.svg" width="100%" alt="Rehan Raza — Data Science, AI/ML and Software Engineering — open interactive portfolio"/></a>
+<a href="https://rehanraza009.github.io/Rehanraza009/" title="Open the full interactive portfolio — contribution city, live stats and aquarium"><img src="./assets/readme-motion-readme-hero-animated.svg" width="100%" alt="Rehan Raza — Data Science, AI/ML and Software Engineering — open interactive portfolio"/></a>
 
 **B.Tech Computer Science & Engineering · Data Science · Galgotias University · Class of 2027**
 
@@ -77,7 +77,7 @@ Selected as a **Google Gemini Student Ambassador**.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rehanraza009/SatQuery-AI" title="Explore SatQuery-AI — satellite imagery and remote-sensing intelligence"><img src="./assets/readme-project-satquery.svg" width="100%" alt="🛰️ SatQuery-AI — Satellite imagery and AI illustration"/></a>
+<a href="https://github.com/Rehanraza009/SatQuery-AI" title="Explore SatQuery-AI — satellite imagery and remote-sensing intelligence"><img src="./assets/readme-motion-readme-project-satquery.svg" width="100%" alt="🛰️ SatQuery-AI — Satellite imagery and AI illustration"/></a>
 
 ### 🛰️ SatQuery-AI
 
@@ -92,7 +92,7 @@ A remote-sensing platform for natural-language question answering and multi-temp
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rehanraza009/CrimIntel" title="Explore CrimIntel — AI-powered network analysis"><img src="./assets/project-crimintel.svg" width="100%" alt="🕵️ CrimIntel — Network graph illustration"/></a>
+<a href="https://github.com/Rehanraza009/CrimIntel" title="Explore CrimIntel — AI-powered network analysis"><img src="./assets/readme-motion-project-crimintel.svg" width="100%" alt="🕵️ CrimIntel — Network graph illustration"/></a>
 
 ### 🕵️ CrimIntel
 
@@ -109,7 +109,7 @@ An investigation-support concept using entity relationships, temporal knowledge 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rehanraza009/RideMesh" title="Explore RideMesh — intelligent carpooling and ride matching"><img src="./assets/project-ridemesh.svg" width="100%" alt="🚘 RideMesh — Carpool route illustration"/></a>
+<a href="https://github.com/Rehanraza009/RideMesh" title="Explore RideMesh — intelligent carpooling and ride matching"><img src="./assets/readme-motion-project-ridemesh.svg" width="100%" alt="🚘 RideMesh — Carpool route illustration"/></a>
 
 ### 🚘 RideMesh
 
@@ -124,7 +124,7 @@ A mobility application for discovering compatible rides using route overlap, tim
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rehanraza009/KisanSetu" title="Explore KisanSetu — farmer-to-customer marketplace"><img src="./assets/project-kisansetu.svg" width="100%" alt="🌾 KisanSetu — Farmer marketplace illustration"/></a>
+<a href="https://github.com/Rehanraza009/KisanSetu" title="Explore KisanSetu — farmer-to-customer marketplace"><img src="./assets/readme-motion-project-kisansetu.svg" width="100%" alt="🌾 KisanSetu — Farmer marketplace illustration"/></a>
 
 ### 🌾 KisanSetu
 
@@ -151,7 +151,7 @@ An Agritech marketplace concept connecting farmers, customers and delivery partn
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Rehanraza009/machine-learning-stock-analysis" title="Explore the machine learning stock analysis project">
-<img src="./assets/readme-project-stock.svg" width="100%" alt="Machine Learning Stock Analysis poster"/>
+<img src="./assets/readme-motion-readme-project-stock.svg" width="100%" alt="Machine Learning Stock Analysis poster"/>
 </a>
 
 **📈 Machine Learning Stock Analysis**
@@ -164,7 +164,7 @@ Full-stack stock-analysis application combining a Next.js interface, backend API
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Rehanraza009/TestHub" title="Explore TestHub — online examination system">
-<img src="./assets/project-posters/testhub.svg" width="100%" alt="TestHub online examination management poster"/>
+<img src="./assets/readme-motion-testhub.svg" width="100%" alt="TestHub online examination management poster"/>
 </a>
 
 **📝 TestHub — Online Examination System**
@@ -179,7 +179,7 @@ Web-based examination platform with admin and student workflows for exam creatio
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Rehanraza009/ipo-web-app-Final" title="Explore the IPO web application and REST APIs">
-<img src="./assets/project-posters/ipo-web-app.svg" width="100%" alt="IPO Web Application poster"/>
+<img src="./assets/readme-motion-ipo-web-app.svg" width="100%" alt="IPO Web Application poster"/>
 </a>
 
 **📊 IPO Web Application**
@@ -192,7 +192,7 @@ IPO-focused web application and REST API development contributed to during the B
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Rehanraza009/JARVIS" title="Explore JARVIS — multilingual desktop voice assistant">
-<img src="./assets/project-posters/jarvis.svg" width="100%" alt="JARVIS desktop voice assistant poster"/>
+<img src="./assets/readme-motion-jarvis.svg" width="100%" alt="JARVIS desktop voice assistant poster"/>
 </a>
 
 **🤖 JARVIS — Desktop Voice Assistant**
@@ -218,7 +218,7 @@ Python desktop assistant with multilingual voice interaction, hands-free convers
 <tr>
 <td width="50%" valign="top">
 
-<p align="center"><img src="./assets/experience-analytics.svg" width="180" alt="Analytics illustration"/></p>
+<p align="center"><img src="./assets/readme-motion-experience-analytics.svg" width="180" alt="Analytics illustration"/></p>
 
 ### 🟢 VisioTechon Services
 
@@ -249,7 +249,7 @@ Supported data analysis and business-oriented reporting, helping organise inform
 </td>
 <td width="50%" valign="top">
 
-<p align="center"><img src="./assets/experience-backend.svg" width="180" alt="API and database illustration"/></p>
+<p align="center"><img src="./assets/readme-motion-experience-backend.svg" width="180" alt="API and database illustration"/></p>
 
 ### 🔵 Bluestock Fintech
 
